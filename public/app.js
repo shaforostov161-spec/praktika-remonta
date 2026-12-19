@@ -25,5 +25,6 @@ $$('.view-project').forEach(b=>b.addEventListener('click',()=>{const p=concepts[
 $('.close-dialog').addEventListener('click',()=>dialog.close());
 $('#dialog-cta').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});
+$('#lead-form button[type=submit]').disabled=false;
 $('#lead-form').addEventListener('submit',e=>{e.preventDefault();const status=$('.form-status');status.hidden=false;status.textContent='Демонстрация выполнена. Данные не отправлены.';e.target.reset()});
 calc();
